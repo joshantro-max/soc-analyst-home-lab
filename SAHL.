@@ -1,0 +1,41 @@
+# SOC Analyst Home Lab
+
+## Project Overview
+
+This project demonstrates practical cybersecurity skills through a simulated Security Operations Centre (SOC) environment.
+
+The objective is to develop and demonstrate skills in security monitoring, log analysis, threat identification, incident investigation, and incident response documentation.
+
+## Project Objectives
+
+- Analyse simulated security logs.
+- Identify suspicious activities and potential security threats.
+- Investigate security incidents.
+- Document indicators of compromise (IOCs).
+- Assess security risks.
+- Recommend appropriate mitigation strategies.
+
+## Tools and Technologies
+
+- Windows Event Logs
+- Microsoft Sentinel concepts
+- Wireshark
+- Python
+- MITRE ATT&CK Framework
+- NIST Cybersecurity Framework
+
+## Investigations
+
+| Investigation | Description | Status |
+|---|---|---|
+| Incident 001 | Suspicious login activity | Planned |
+| Incident 002 | Potential phishing attempt | Planned |
+| Incident 003 | Unusual network activity | Planned |
+
+## Learning Outcomes
+
+This project aims to strengthen practical knowledge of SOC operations, security monitoring, incident response, and cybersecurity risk management.
+
+## Disclaimer
+
+All investigations use simulated or authorised lab data for educational purposes. No unauthorised systems or networks are accessed.
